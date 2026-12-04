@@ -1,6 +1,4 @@
-# Rechael Zavaleta
-
-**Electrónica y Telecomunicaciones** · Perú
+![Rechael Zavaleta, Electrónica y Telecomunicaciones](./banner.svg)
 
 Trabajo en diseño electrónico, sistemas eléctricos y comunicaciones móviles. En este perfil documento proyectos con su criterio de diseño, sus cálculos y sus resultados.
 

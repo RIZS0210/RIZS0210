@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="Rechael Zavaleta, Electrónica y Telecomunicaciones">
+  <style>
+    .nombre { font: 800 76px 'Segoe UI', Inter, Helvetica, Arial, sans-serif; fill: #F2EFE6; letter-spacing: -1px; }
+    .linea  { font: 600 26px Consolas, 'SF Mono', Menlo, monospace; fill: #E9FF3B; letter-spacing: 3px; }
+    .areas  { font: 400 21px Consolas, 'SF Mono', Menlo, monospace; fill: #8A8FA3; letter-spacing: 1px; }
+    .codigo { font: 400 19px Consolas, 'SF Mono', Menlo, monospace; fill: #5D647A; }
+    .clave  { fill: #E9FF3B; }
+    .marca  { font: 600 14px Consolas, 'SF Mono', Menlo, monospace; fill: #5D647A; }
+    .trazo  { fill: none; stroke: #5D647A; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .pulso  { fill: none; stroke: #E9FF3B; stroke-width: 4; stroke-linecap: round; stroke-dasharray: 70 930; animation: correr 5s linear infinite; }
+    .onda   { fill: none; stroke: #E9FF3B; stroke-width: 4; stroke-linecap: round; animation: emitir 2.4s ease-in-out infinite; }
+    .o2     { animation-delay: .3s; }
+    .o3     { animation-delay: .6s; }
+    @keyframes correr { from { stroke-dashoffset: 1000; } to { stroke-dashoffset: 0; } }
+    @keyframes emitir { 0%, 100% { opacity: .15; } 45% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .pulso, .onda { animation: none; } }
+  </style>
+
+  <rect width="1280" height="360" rx="18" fill="#0B0C10"/>
+
+  <text x="64" y="104" class="nombre">Rechael Zavaleta</text>
+  <text x="68" y="152" class="linea">ELECTRÓNICA Y TELECOMUNICACIONES</text>
+  <text x="68" y="192" class="areas">PCB · sistemas eléctricos · redes móviles · código</text>
+
+  <!-- programación -->
+  <g class="codigo">
+    <text x="804" y="70"><tspan class="clave">while</tspan> (energia) {</text>
+    <text x="826" y="98">medir();</text>
+    <text x="826" y="126">transmitir();</text>
+    <text x="804" y="154">}</text>
+  </g>
+
+  <!-- telecomunicaciones: torre con antenas -->
+  <g class="trazo">
+    <path d="M1130 236 L1156 66 L1182 236"/>
+    <path d="M1134 210 L1175 190 M1178 210 L1137 190 M1140 170 L1169 150 M1172 170 L1143 150 M1146 130 L1163 112 M1166 130 L1149 112"/>
+    <path d="M1137 190 H1175 M1143 150 H1169 M1149 112 H1163"/>
+  </g>
+  <rect x="1139" y="58" width="9" height="28" rx="2" fill="#F2EFE6"/>
+  <rect x="1164" y="58" width="9" height="28" rx="2" fill="#F2EFE6"/>
+  <circle cx="1156" cy="52" r="5" fill="#E9FF3B"/>
+  <path class="onda" d="M1122 52 Q1112 72 1122 92 M1190 52 Q1200 72 1190 92"/>
+  <path class="onda o2" d="M1102 40 Q1084 72 1102 104 M1210 40 Q1228 72 1210 104"/>
+  <path class="onda o3" d="M1082 28 Q1056 72 1082 116 M1230 28 Q1256 72 1230 116"/>
+
+  <!-- esquemático: fuente AC, resistencia, capacitor, amplificador, chip, señal digital y tierra -->
+  <g class="trazo">
+    <path d="M40 300 V274 H86 M22 300 H58 M29 310 H51 M36 320 H44"/>
+    <circle cx="108" cy="274" r="22"/>
+    <path d="M96 274 Q102 260 108 274 T120 274"/>
+    <path d="M130 274 H214 l8 -14 l16 28 l16 -28 l16 28 l16 -28 l16 28 l8 -14 H390"/>
+    <path d="M390 252 V296 M406 252 V296"/>
+    <path d="M406 274 H486 V288 H520"/>
+    <path d="M520 244 L576 274 L520 304 Z M529 260 H539 M529 288 H539 M534 283 V293"/>
+    <path d="M576 274 H680"/>
+    <path d="M520 260 H502 V226 H600 V274"/>
+    <rect x="680" y="246" width="76" height="56" rx="4"/>
+    <path d="M692 246 V234 M708 246 V234 M728 246 V234 M744 246 V234 M692 302 V314 M708 302 V314 M728 302 V314 M744 302 V314"/>
+    <path d="M756 274 H842 V252 H872 V274 H902 V252 H932 V274 H1156 V236"/>
+  </g>
+  <circle cx="600" cy="274" r="5" fill="#5D647A"/>
+  <text x="705" y="280" class="marca">MCU</text>
+  <text x="248" y="318" class="marca">R1</text>
+  <text x="386" y="318" class="marca">C1</text>
+  <text x="534" y="326" class="marca">U1</text>
+
+  <path class="pulso" pathLength="1000" d="M40 274 H86 H214 l8 -14 l16 28 l16 -28 l16 28 l16 -28 l16 28 l8 -14 H486 V288 H520 L576 274 H842 V252 H872 V274 H902 V252 H932 V274 H1156 V236"/>
+</svg>
